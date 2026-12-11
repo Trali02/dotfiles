@@ -74,6 +74,10 @@
   services.displayManager.sddm.enable = true;
   services.displayManager.sddm.wayland.enable = true;
 
+  # Enable the COSMIC login manager
+  # services.displayManager.cosmic-greeter.enable = true;
+  # services.desktopManager.cosmic.enable = true;
+
   # Configure keymap in X11
   services.xserver.xkb = {
     layout = "de";
@@ -123,6 +127,9 @@
       };
     };
   };
+  
+  # Enables auto rotate and lid sensor
+  hardware.sensor.iio.enable = true;
 
   services.blueman.enable = true;
 
@@ -143,8 +150,11 @@
   };
 
   # Enable automatic login for the user.
-  services.xserver.displayManager.autoLogin.enable = true;
-  services.xserver.displayManager.autoLogin.user = "trali";
+  services.displayManager.autoLogin = {
+    enable = true;
+    # Replace `yourUserName` with the actual username of user who should be automatically logged in
+    user = "yourUserName";
+  };
   
 
   # Install firefox.
@@ -190,15 +200,15 @@
     #  wget
   ];
 
-  programs.hyprland = {
-    enable = true;
-    xwayland.enable = true;
-  };
-  programs.niri = {
-    enable = true;
-  };
+  # programs.hyprland = {
+  #   enable = true;
+  #   xwayland.enable = true;
+  # };
+  # programs.niri = {
+  #   enable = true;
+  # };
   security.polkit.enable = true; # polkit
-  security.pam.services.swaylock = { };
+  # security.pam.services.swaylock = { };
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
