@@ -70,13 +70,13 @@
   # Enable the X11 windowing system.
   services.xserver.enable = true;
 
-  services.desktopManager.plasma6.enable = true;
-  services.displayManager.sddm.enable = true;
-  services.displayManager.sddm.wayland.enable = true;
+  # services.desktopManager.plasma6.enable = true;
+  # services.displayManager.sddm.enable = true;
+  # services.displayManager.sddm.wayland.enable = true;
 
   # Enable the COSMIC login manager
-  # services.displayManager.cosmic-greeter.enable = true;
-  # services.desktopManager.cosmic.enable = true;
+  services.displayManager.cosmic-greeter.enable = true;
+  services.desktopManager.cosmic.enable = true;
 
   # Configure keymap in X11
   services.xserver.xkb = {
@@ -153,7 +153,7 @@
   services.displayManager.autoLogin = {
     enable = true;
     # Replace `yourUserName` with the actual username of user who should be automatically logged in
-    user = "yourUserName";
+    user = "trali";
   };
   
 
