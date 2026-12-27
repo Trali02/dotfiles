@@ -15,11 +15,8 @@ in {
     packages = [
       pkgs.nixfmt
       pkgs.rustup
-      pkgs.exercism
       pkgs.libgcc
       pkgs.gcc
-      pkgs.helix
-      pkgs.pavucontrol
       pkgs.htop
       pkgs.zig
       pkgs.pokeget-rs
@@ -34,9 +31,6 @@ in {
       # (pkgs.nerdfonts.override { fonts = [ "FiraCode" "JetBrainsMono" ]; })
       pkgs.nerd-fonts.jetbrains-mono
       pkgs.nerd-fonts.fira-code
-      pkgs.picard
-      pkgs.amberol
-      pkgs.unityhub
 
       pkgs.gowall
       pkgs.gleam
@@ -49,8 +43,8 @@ in {
       pkgs.nodejs
       pkgs.inkscape
       pkgs.freecad
-      pkgs.zotero
       pkgs.orca-slicer
+      pkgs.solidcraft
     ];
   };
   wayland.windowManager.hyprland = {
